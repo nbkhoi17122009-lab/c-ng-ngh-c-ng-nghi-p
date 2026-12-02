@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TECHHUB - Công nghệ công nghiệp</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+/* THANH ĐIỀU HƯỚNG */
+header {
+    background: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px #00000008;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+nav a {
+    text-decoration: none;
+    color: #475569;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+/* PHẦN GIỚI THIỆU */
+.hero {
+    max-width: 1100px;
+    margin: 65px auto;
+    padding: 0 25px;
+    text-align: center;
+}
+
+.tag {
+    color: #2563eb;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin: 18px 0;
+    color: #172554;
+}
+
+.hero p {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.hero img {
+    width: 100%;
+    max-height: 340px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+/* NÚT BẤM */
+.btn {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-bottom: 30px;
+}
+
+/* CÁC LỚP HỌC */
+.container {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 25px;
+}
+
+.section-title {
+    font-size: 25px;
+    margin-bottom: 25px;
+    color: #172554;
+}
+
+.classes, .subjects {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.card {
+    background: white;
+    padding: 28px 15px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #e2e8f0;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px #0000000d;
+}
+
+.card h3 {
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* CHỦ ĐỀ */
+.subjects {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.subject {
+    background: white;
+    border: 1px solid #e2e8f0;
+    padding: 25px 15px;
+    border-radius: 12px;
+}
+
+.subject h3 {
+    margin-bottom: 10px;
+    color: #1e40af;
+}
+
+.subject p {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* CHÂN TRANG */
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 70px;
+    font-size: 14px;
+}
+
+/* ĐIỆN THOẠI */
+@media (max-width: 650px) {
+    header {
+        padding: 16px 5%;
+    }
+
+    nav a {
+        margin-left: 8px;
+        font-size: 12px;
+    }
+
+    .hero {
+        margin: 40px auto;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .classes {
+        grid-template-columns: 1fr;
+    }
+
+    .subjects {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">TECHHUB</div>
+    <nav>
+        <a href="#home">Trang chủ</a>
+        <a href="#classes">Bài học</a>
+        <a href="#subjects">Chủ đề</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="tag">NỀN TẢNG HỌC TẬP THPT</div>
+
+    <h1>Khám phá thế giới Công nghệ</h1>
+
+    <p>
+        Học tập, khám phá và sáng tạo cùng
+        môn Công nghệ công nghiệp.
+        <br>
+        Kiến thức hữu ích dành cho học sinh THPT.
+    </p>
+
+    <a href="#classes" class="btn">Bắt đầu học ngay</a>
+
+    <img
+    src="https://images.unsplash.com/photo-1565043666747-69f6646db940?w=1200"
+    alt="Nhà máy công nghiệp hiện đại">
+</section>
+
+<section class="container" id="classes">
+
+    <h2 class="section-title">
+        Chọn lớp học của bạn
+    </h2>
+
+    <div class="classes">
+
+        <div class="card">
+            <h3>Công nghệ 10</h3>
+            <p>Khám phá kiến thức cơ bản về công nghệ.</p>
+        </div>
+
+        <div class="card">
+            <h3>Công nghệ 11</h3>
+            <p>Tìm hiểu kỹ thuật và các hệ thống công nghiệp.</p>
+        </div>
+
+        <div class="card">
+            <h3>Công nghệ 12</h3>
+            <p>Khám phá điện, điện tử và tự động hóa.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="container" id="subjects">
+
+    <h2 class="section-title">
+        Khám phá kiến thức
+    </h2>
+
+    <div class="subjects">
+
+        <div class="subject">
+            <h3>⚙️ Cơ khí</h3>
+            <p>Máy móc, vật liệu và chế tạo cơ khí.</p>
+        </div>
+
+        <div class="subject">
+            <h3>⚡ Kỹ thuật điện</h3>
+            <p>Mạch điện và các hệ thống điện.</p>
+        </div>
+
+        <div class="subject">
+            <h3>💻 Điện tử</h3>
+            <p>Linh kiện và các mạch điện tử.</p>
+        </div>
+
+        <div class="subject">
+            <h3>🤖 Tự động hóa</h3>
+            <p>Robot và hệ thống điều khiển.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <h3>TECHHUB</h3>
+    <p>Học tập và sáng tạo cùng Công nghệ công nghiệp.</p>
+    <p>© 2026 TECHHUB</p>
+</footer>
+
+</body>
+</html>
